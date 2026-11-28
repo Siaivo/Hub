@@ -3,7 +3,7 @@
     "id": "anti-dmca",
     "name": "Anti DMCA",
     "description": "Обхід обмежень DMCA: прибирає або замінює заблоковані джерела у видачі.",
-    "url": "https://levende.github.io/lampa-plugins/anti-dmca.js",
+    "url": "https://lampa-pack.github.io/anti-dmca.js",
     "author": "@levende",
     "category": "video"
   },
