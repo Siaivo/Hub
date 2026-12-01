@@ -81,6 +81,14 @@
     "category": "other"
   },
   {
+    "id": "fluidity",
+    "name": "Fluidity",
+    "description": "<img width=\"2560\" height=\"1280\" alt=\"image\" src=\"https://github.com/user-attachments/assets/5d9b208e-8c5f-4bbb-8831-480e652ecf62\" />\n\nМобільний інтерфейс для Lampa. Плагін перемальовує Lampa під телефон: нова головна зі слайдером, своя сторінка онлайн-перегляду з трейлером, рейтингами та добіркою схожих, нижня панель, бічне меню, пошук, сповіщення й налаштування.\n\nВмикається лише на телефонах. На ТБ і ПК Lampa лишається такою, як була.",
+    "url": "https://werpenart.github.io/Fluidity/fluidity.js",
+    "author": "werpenart",
+    "category": "theme"
+  },
+  {
     "id": "history-filter",
     "name": "History Filter",
     "description": "Фільтрування та видалення елементів з історії перегляду за різними критеріями.",
